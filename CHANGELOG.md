@@ -2,6 +2,12 @@
 
 All notable releases of TypeMint are documented here.
 
+## v1.0.3 (2026-11)
+
+- **Clearer Extension UI & Store Copy**: Rewrote Chrome/Firefox store summaries and Studio labels in plain, jargon-free English, added cross-browser `Browser Profile Sync` messaging for Firefox/Edge users, and removed platform-specific `Ctrl+V` hints on macOS.
+- **Smoother Free-to-Pro Navigation**: Clicking an upgrade prompt after reaching a Free quota now opens **Home & Upgrade** directly instead of Settings.
+- **Empty-State Polish**: Fixed the toolbar popup empty state so a library with zero snippets displays a helpful prompt instead of `No snippets match ""`.
+
 ## v1.0.2 (2026-11)
 
 - **Tab-to-Expand Mode (Briskine / IDE style)**: Added a new `Confirm with Tab` trigger mode globally and per-snippet. Pressing `Tab` after a matching shortcut expands in-place without jumping focus; unmatched `Tab` behaves natively.

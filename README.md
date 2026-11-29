@@ -1,9 +1,9 @@
 # TypeMint
 
-**Fast, 100% local-first text expander and snippet manager for Chrome, Edge, and Firefox.**
-No login. No cloud snippet storage. No monthly subscription.
+**Type less everywhere. Never send a keystroke to the cloud.**
+100% local-first text expander and snippet manager for Chrome, Edge, and Firefox. What other expanders track, we never collect: no login, no cloud snippet storage, no monthly subscription.
 
-**[Official Website & Live Demo (gettypemint.com)](https://gettypemint.com)** · **[Community Templates](./templates/)** · **[Changelog](./CHANGELOG.md)** · **[Report a Bug / Request a Feature](../../issues)**
+**[Install for Chrome & Edge](https://chromewebstore.google.com/detail/typemint/pcpggfppkdbainjbjmjpkngibbmcfpci)** · **[Install for Firefox](https://addons.mozilla.org/addon/typemint/)** · **[Official Website & Live Demo](https://gettypemint.com)** · **[Community Templates](./templates/)** · **[Changelog](./CHANGELOG.md)** · **[Issues](../../issues)**
 
 ![TypeMint Demo](./assets/typemint-demo.gif)
 
