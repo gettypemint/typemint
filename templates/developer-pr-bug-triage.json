@@ -1,0 +1,36 @@
+{
+  "app": "TypeMint",
+  "schemaVersion": 3,
+  "folders": [
+    {
+      "id": "pack-dev",
+      "name": "Developer PR & Bug Triage"
+    }
+  ],
+  "snippets": [
+    {
+      "label": "Constructive PR Review",
+      "shortcut": "/pr-review",
+      "body": "Thanks for putting this together! Overall looks clean ({select:Verdict|LGTM with minor nits,Needs one quick fix before merge,Ready to ship}).\n\n- What works well: {input:Highlight|default=clear separation of logic and solid test coverage}\n- Suggestion: {textarea:Notes|default=Consider extracting the helper so edge cases are easier to unit test.}\n\n{cursor}",
+      "isRichText": false,
+      "folderId": "pack-dev",
+      "tags": ["dev", "pr", "code-review"]
+    },
+    {
+      "label": "Reproducible Bug Report",
+      "shortcut": "/bug-report",
+      "body": "**Environment**: {select:Browser|Chrome,Firefox,Edge,Safari} · {date:YYYY-MM-DD}\n**Page**: {title} ({url})\n**Severity**: {select:Severity|P1 - Blocker,P2 - High,P3 - Minor}\n\n**Steps to reproduce**:\n1. {cursor}\n\n**Expected**: {input:Expected Behavior|default=Action completes cleanly}\n**Actual**: {input:Actual Behavior|default=Error or unexpected state}",
+      "isRichText": false,
+      "folderId": "pack-dev",
+      "tags": ["dev", "qa", "bug"]
+    },
+    {
+      "label": "Incident Status Update",
+      "shortcut": "/incident",
+      "body": "[{select:Status|Investigating,Identified,Monitoring,Resolved}] {input:Incident Title|default=API Latency Spike} ({time:HH:mm})\n\n- Impact: {input:Impact|default=Elevated response times for a subset of requests}\n- Current Action: {input:Action|default=Rolling back the latest edge config change}\n- Next Update: in {select:Next Update|15 minutes,30 minutes,1 hour}",
+      "isRichText": false,
+      "folderId": "pack-dev",
+      "tags": ["dev", "ops", "incident"]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "app": "TypeMint",
+  "schemaVersion": 3,
+  "folders": [
+    {
+      "id": "pack-cards",
+      "name": "Warm Greeting Cards"
+    }
+  ],
+  "snippets": [
+    {
+      "label": "Personalized Birthday Card",
+      "shortcut": "/bday",
+      "body": "Dearest {input:Friend Name|default=Emma},\n\nHappy Birthday!\n\nWishing you a year filled with quiet mornings, big laughs, and every good thing you deserve. I still smile thinking about {input:Favorite Memory|default=our weekend coffee talks}!\n\n{checkbox:Add Coffee Invite|checked=true|text=Let's grab coffee or dinner soon to celebrate properly!\n\n}With all my warmest wishes,\n{var:my_name}",
+      "isRichText": false,
+      "folderId": "pack-cards",
+      "tags": ["personal", "birthday", "card"]
+    },
+    {
+      "label": "Thoughtful Thank-You Note",
+      "shortcut": "/thankyou-card",
+      "body": "Hi {input:Recipient Name|default=there},\n\nJust wanted to send a quick, genuine thank-you for {input:What They Did|default=taking the time to help out today}. It honestly made my whole week way easier.\n\nNext coffee is on me!\n\nWarmly,\n{var:my_name}",
+      "isRichText": false,
+      "folderId": "pack-cards",
+      "tags": ["personal", "thanks", "card"]
+    },
+    {
+      "label": "Seasonal Holiday Note",
+      "shortcut": "/holiday",
+      "body": "Hi {input:Name|default=there},\n\nWishing you and yours a restful, happy {select:Occasion|holiday season,New Year,long weekend}! Hope you get plenty of time away from screens and with the people you love.\n\nAll the best,\n{var:my_name}",
+      "isRichText": false,
+      "folderId": "pack-cards",
+      "tags": ["personal", "holiday", "card"]
+    }
+  ]
+}

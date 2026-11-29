@@ -1,0 +1,36 @@
+{
+  "app": "TypeMint",
+  "schemaVersion": 3,
+  "folders": [
+    {
+      "id": "pack-freelance",
+      "name": "Freelance Quotes & Invoices"
+    }
+  ],
+  "snippets": [
+    {
+      "label": "Project Quote Calculator",
+      "shortcut": "/quote-pro",
+      "body": "{subject:Project Estimate: {input:Project Name|default=Website Redesign}}\nHi {first_name|default=there},\n\nThanks for sharing the brief for {input:Project Name|default=Website Redesign}. Here is a straightforward estimate:\n\n- Estimated Hours: {input:Hours|default=20} hrs\n- Hourly Rate: ${input:Hourly Rate|default=95}/hr\n- Discount: {input:Discount %|default=10}%\n- Estimated Total: ${calc:{input:Hours|default=20} * {input:Hourly Rate|default=95} * (1 - {input:Discount %|default=10} / 100):2}\n\n{checkbox:Include 50% Deposit Note|checked=true|text=To lock in the start date, a 50% deposit (${calc:{input:Hours|default=20} * {input:Hourly Rate|default=95} * (1 - {input:Discount %|default=10} / 100) * 0.5:2}) kicks off work.\n\n}This estimate is valid through {date+7b:MMM D, YYYY}.\n\n{snippet:/sig}",
+      "isRichText": false,
+      "folderId": "pack-freelance",
+      "tags": ["freelance", "quote", "calc"]
+    },
+    {
+      "label": "Polite Scope-Creep Pushback",
+      "shortcut": "/scope",
+      "body": "Hi {first_name|default=there},\n\nGreat idea adding {input:Extra Request|default=this extra feature}! Because it sits outside our original milestone scope, I can handle it in one of two ways:\n\n1. Add it to the current sprint as a small add-on (+{input:Extra Hours|default=4} hrs / ${calc:{input:Extra Hours|default=4} * {input:Hourly Rate|default=95}:2}).\n2. Queue it cleanly for Phase 2 so we still hit our {date+5b:MMM D} launch date.\n\nLet me know which option works better for you!\n\n{snippet:/sig}",
+      "isRichText": false,
+      "folderId": "pack-freelance",
+      "tags": ["freelance", "client", "scope"]
+    },
+    {
+      "label": "Friendly Invoice Follow-Up",
+      "shortcut": "/inv-nudge",
+      "body": "{subject:Quick check-in on Invoice #{input:Invoice Number|default=1042}}\nHi {first_name|default=there},\n\nHope your week is going well! Just floating Invoice #{input:Invoice Number|default=1042} (${input:Amount|default=950}) back to the top of your inbox in case it slipped past accounting.\n\nPlease let me know if you need the PDF re-sent or any extra PO details.\n\nThanks!\n{var:my_name}",
+      "isRichText": false,
+      "folderId": "pack-freelance",
+      "tags": ["freelance", "invoice", "email"]
+    }
+  ]
+}

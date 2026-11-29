@@ -1,0 +1,36 @@
+{
+  "app": "TypeMint",
+  "schemaVersion": 3,
+  "folders": [
+    {
+      "id": "pack-support-community",
+      "name": "Customer Support Empathy"
+    }
+  ],
+  "snippets": [
+    {
+      "label": "Honest Delay Update",
+      "shortcut": "/delay",
+      "body": "Hi {first_name|default=there},\n\nSorry for the wait on {input:Topic|default=your request}. I didn't want to leave you hanging without an update - we're actively working through this and expect to have a concrete answer for you by {date+2b:dddd, MMM D}.\n\nThanks for bearing with us.\n\n{snippet:/sig}",
+      "isRichText": false,
+      "folderId": "pack-support-community",
+      "tags": ["support", "empathy", "update"]
+    },
+    {
+      "label": "Refund Processed Confirmation",
+      "shortcut": "/refund-ok",
+      "body": "Hi {first_name|default=there},\n\nNo problem at all - I just issued a full refund of ${input:Amount|default=19} for order #{input:Order ID|default=1001}. Depending on your bank, it should show back up on your card by {date+5b:MMM D, YYYY}.\n\nIf you ever have a spare second, I'd love a one-line note on what didn't fit your workflow so I can improve it.\n\n{snippet:/sig}",
+      "isRichText": false,
+      "folderId": "pack-support-community",
+      "tags": ["support", "refund"]
+    },
+    {
+      "label": "Feature Request Logged",
+      "shortcut": "/feat-logged",
+      "body": "Hi {first_name|default=there},\n\nThat makes a ton of sense - thanks for taking the time to write it out! I've logged \"{input:Feature Summary|default=this workflow improvement}\" on our roadmap tracker and linked your note so I can ping you if we ship it.\n\n{snippet:/sig}",
+      "isRichText": false,
+      "folderId": "pack-support-community",
+      "tags": ["support", "roadmap", "feedback"]
+    }
+  ]
+}
